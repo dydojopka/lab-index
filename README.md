@@ -43,6 +43,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;2.2. <a href="https://github.com/dydojopka/Local-Stock-Tracker-report">Отчёт</a>
 </p>
 
+## Параллельное программирование
+
+<p>
+1. <a href="https://github.com/dydojopka/AshroevE-PP-lab1">Основы многопоточности в Java</a><br>
+2. <a href="https://github.com/dydojopka/AshroevE-PP-lab2">Разделение вычислительной задачи между потоками</a><br>
+3. <a href="https://github.com/dydojopka/AshroevE-PP-lab3">Гонки данных и синхронизация</a><br>
+4. <a href="https://github.com/dydojopka/AshroevE-PP-lab4">Взаимодействие потоков и блокировки</a><br>
+5. <a href="https://github.com/dydojopka/AshroevE-PP-lab5">Пулы потоков - ExecutorService</a><br>
+6. <a href="https://github.com/dydojopka/AshroevE-PP-lab6">Сервис такси</a>
+</p>
+
 ## Программирование для мобильных платформ
 
 <p>
