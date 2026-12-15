@@ -51,7 +51,8 @@
 3. <a href="https://github.com/dydojopka/AshroevE-PP-lab3">Гонки данных и синхронизация</a><br>
 4. <a href="https://github.com/dydojopka/AshroevE-PP-lab4">Взаимодействие потоков и блокировки</a><br>
 5. <a href="https://github.com/dydojopka/AshroevE-PP-lab5">Пулы потоков - ExecutorService</a><br>
-6. <a href="https://github.com/dydojopka/AshroevE-PP-lab6">Сервис такси</a>
+6. <a href="https://github.com/dydojopka/AshroevE-PP-lab6">Сервис такси</a><br>
+7. <a href="https://github.com/dydojopka/AshroevE-PP-lab7">Проверка доступности сайтов</a>
 </p>
 
 ## Программирование для мобильных платформ
