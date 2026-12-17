@@ -5,6 +5,7 @@
 ## Алгоритмы компьютерной графики
 
 <p>
+4. <a href="https://github.com/dydojopka/lighting-models">Доклад</a><br>
 <strong>1. Библиотека CreateJS</strong><br>
 &nbsp;&nbsp;&nbsp;&nbsp;1.4. <a href="https://github.com/dydojopka/Bubble-pop">Редактор квадратов</a>
 </p>
