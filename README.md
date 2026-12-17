@@ -66,7 +66,10 @@
 ## Системы ИИ
 
 <p>
-1. <a href="https://github.com/dydojopka/AI_systems-lab1">Онтологическое моделирование</a>
+1. <a href="https://github.com/dydojopka/AI_systems-lab1">Онтологическое моделирование</a><br>
+2. <a href="https://github.com/dydojopka/AI_systems-lab2">Экспертная система</a><br>
+3. <a href="https://github.com/dydojopka/AI_systems-lab3">Программирование генетического алгоритма</a><br>
+4. <a href="https://github.com/dydojopka/AI_systems-lab4">Разведочный анализ данных</a>
 </p>
 
 ## Учебные практики
